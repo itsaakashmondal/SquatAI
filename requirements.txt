@@ -1,0 +1,6 @@
+PyYAML==6.0.3
+numpy==1.26.4
+mediapipe==0.10.21
+opencv-contrib-python==4.11.0.86
+streamlit==1.41.1
+imageio-ffmpeg==0.6.0

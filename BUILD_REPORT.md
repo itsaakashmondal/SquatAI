@@ -1,0 +1,9 @@
+# Build note
+
+Goal: a reproducible consumer-facing squat feedback prototype, prioritizing evidence and uncertainty over false certainty.
+
+Stack: Python 3.12, Streamlit, MediaPipe Pose, OpenCV, NumPy, PyYAML, bundled FFmpeg. No paid APIs or external services. Incremental software/API cost ₹0; marginal API cost per video ₹0 (electricity, hardware, internet and existing subscriptions excluded). Actual elapsed build time: candidate must enter their measured time before submission; not independently measured.
+
+Trade-offs: local CPU inference rather than untested cloud hosting; deterministic skill interpreter rather than runtime LLM; conservative evidence gates; Hough-circle plate center proxy rather than trained barbell detector; stage-based progress rather than ETA. Original skill thresholds unchanged. Camera and repetition heuristics are app choices, not document rules.
+
+Verified: Windows 3.12 Stage 5.6.1 ran 31 tests and processed sample; Stage 5.7.1 browser screenshot confirms analysis completed, 2 candidate reps, side-view proxy 91.5%, camera proxy passed, plate coverage 78.8%. User checklist indicates annotated playback and landmark/bar marker checks completed; no quantitative ground truth. Final package development tests: see evidence/test_results.txt. Final UI layout changes not browser-tested here. No runtime LLM, no public deployment, no real unsuitable recording verified, no real definitive verdicts demonstrated. Source citations are mapped by skill; independent exhaustive semantic source audit not established. Raw JSON reason codes may be less specific than readable presentation. Pose visibility is not accuracy. Plate center is not verified shaft center. Nominal FPS timestamps, incomplete tracking, occlusion, low resolution, trusted internal JSON and synchronous CPU processing are limitations.

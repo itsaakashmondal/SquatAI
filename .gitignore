@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+
+vision_output*/
+*.mp4
+*.mov
+*.avi
+*.zip
+movement_test*/
+assessment_test*/
+sample_test*/
+.env.*
+.streamlit/secrets.toml
